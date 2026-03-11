@@ -1,0 +1,63 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F3F8FA;
+  padding-top: 120px;
+}
+
+.dashboard-header {
+  padding: 40px 60px;
+}
+
+.dashboard-header h1 {
+  font-size: 34px;
+  color: #2F8F9D;
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+  padding: 0 60px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.gradient1 { background: linear-gradient(135deg, #2F8F9D, #8ED1C6); }
+.gradient2 { background: linear-gradient(135deg, #C9A24D, #F2C572); }
+.gradient3 { background: linear-gradient(135deg, #4A90E2, #7BB6FF); }
+
+.card h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.appointments {
+  padding: 60px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.appointment-card:hover {
+  transform: translateX(5px);
+}

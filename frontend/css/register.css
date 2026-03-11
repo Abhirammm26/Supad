@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #2F8F9D, #8ED1C6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.signup-wrapper {
+  width: 95%;
+  max-width: 1100px;
+  height: 700px;
+  display: flex;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+/* LEFT PANEL */
+.signup-left {
+  flex: 1;
+  padding: 80px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signup-left h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.signup-left p {
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+/* RIGHT FORM */
+.signup-card {
+  flex: 1;
+  background: white;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signup-card h2 {
+  color: #2F8F9D;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.signup-card input,
+.signup-card select {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.signup-card input:focus,
+.signup-card select:focus {
+  outline: none;
+  border: 1px solid #2F8F9D;
+  box-shadow: 0 0 10px rgba(47,143,157,0.2);
+}
+
+/* BUTTON */
+.primary-btn {
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #2F8F9D;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #C9A24D;
+}
+
+/* LOGIN LINK */
+.login-link {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.login-link a {
+  color: #2F8F9D;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Floating blobs */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.2;
+  animation: float 10s infinite ease-in-out;
+}
+
+.blob1 {
+  width: 250px;
+  height: 250px;
+  background: white;
+  top: -60px;
+  right: -60px;
+}
+
+.blob2 {
+  width: 200px;
+  height: 200px;
+  background: white;
+  bottom: -80px;
+  left: -80px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(25px); }
+  100% { transform: translateY(0); }
+}

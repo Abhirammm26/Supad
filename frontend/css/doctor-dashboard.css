@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #F4F9FC;
+}
+
+/* TOP NAV */
+.top-nav {
+  height: 70px;
+  background: linear-gradient(135deg, #2F8F9D, #5CC0B8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  color: white;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logout-btn {
+  background: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #2F8F9D;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #C9A24D;
+  color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: white;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  padding: 30px;
+  box-shadow: 5px 0 20px rgba(0,0,0,0.05);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 0;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  color: #2F8F9D;
+  font-weight: 600;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  margin-left: 240px;
+  padding: 100px 40px 40px 40px;
+}
+
+/* OVERVIEW CARDS */
+.overview {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.card {
+  flex: 1;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+}
+
+.blue { background: linear-gradient(135deg, #4A90E2, #6CB5F3); }
+.teal { background: linear-gradient(135deg, #2F8F9D, #8ED1C6); }
+.gold { background: linear-gradient(135deg, #C9A24D, #F2C572); }
+
+/* TABLE */
+table {
+  width: 100%;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.upcoming { background: #E6F7F5; color: #2F8F9D; }
+.completed { background: #FFF5E6; color: #C9A24D; }
+
+/* DETAILS */
+.details-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  gap: 60px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* PRESCRIPTION */
+.prescription-card {
+  background: #F9FBFC;
+  border-left: 6px solid #2F8F9D;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.signature {
+  margin-top: 20px;
+  text-align: right;
+  font-style: italic;
+}

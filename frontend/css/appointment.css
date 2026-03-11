@@ -1,0 +1,129 @@
+:root {
+  --primary: #2F8F9D;
+  --secondary: #8ED1C6;
+  --background: #F7FBFA;
+  --text-dark: #1F2933;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* Floating visuals */
+.float {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.18;
+  animation: float 10s ease-in-out infinite;
+}
+
+.float.one {
+  width: 250px;
+  height: 250px;
+  background: var(--secondary);
+  top: -100px;
+  right: -100px;
+}
+
+.float.two {
+  width: 180px;
+  height: 180px;
+  background: var(--primary);
+  bottom: 10%;
+  left: -90px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+  100% { transform: translateY(0); }
+}
+
+/* Nav */
+.nav {
+  padding: 30px 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  color: var(--primary);
+}
+
+/* Layout */
+.appointment-wrapper {
+  display: flex;
+  gap: 80px;
+  padding: 80px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Info */
+.appointment-info h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 42px;
+  color: var(--primary);
+}
+
+.appointment-info p {
+  margin-top: 20px;
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+/* Form */
+.appointment-form {
+  background: white;
+  padding: 50px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.appointment-form input,
+.appointment-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.appointment-form textarea {
+  resize: none;
+  height: 90px;
+}
+
+.appointment-form button {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.appointment-form button:hover {
+  background: #257C86;
+}
+
+#statusMsg {
+  margin-top: 15px;
+  font-weight: 500;
+}

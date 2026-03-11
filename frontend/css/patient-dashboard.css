@@ -1,0 +1,136 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F4F9FC;
+  margin: 0;
+  padding-top: 100px;
+}
+
+/* NAVBAR */
+.dashboard-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(135deg, #2F8F9D, #5CC0B8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  color: white;
+  z-index: 1000;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.role {
+  margin-left: 20px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logout-btn {
+  background: white;
+  color: #2F8F9D;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #C9A24D;
+  color: white;
+}
+
+/* HEADER */
+.dashboard-header {
+  padding: 40px 60px;
+}
+
+.dashboard-header h1 {
+  color: #2F8F9D;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 30px;
+  padding: 0 60px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.gradient1 { background: linear-gradient(135deg, #2F8F9D, #8ED1C6); }
+.gradient2 { background: linear-gradient(135deg, #C9A24D, #F2C572); }
+.gradient3 { background: linear-gradient(135deg, #4A90E2, #7BB6FF); }
+
+/* PROFILE */
+.patient-profile {
+  padding: 60px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  gap: 60px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.info-group p {
+  margin-bottom: 10px;
+}
+
+/* APPOINTMENT */
+.appointment-section {
+  padding: 60px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* PRESCRIPTION */
+.prescription-section {
+  padding: 60px;
+}
+
+.prescription-card {
+  background: #F9FBFC;
+  border-left: 6px solid #2F8F9D;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.pres-body {
+  line-height: 1.8;
+}

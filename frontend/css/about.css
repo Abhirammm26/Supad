@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #F7FBFA;
+}
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 80px;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  color: var(--primary);
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.nav-links .cta {
+  color: white;
+  background: var(--primary);
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.about-hero {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #2F8F9D, #8ED1C6);
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.doctor-section {
+  padding: 80px 60px;
+}
+
+.doctor-container {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.doctor-image img {
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.doctor-info {
+  max-width: 500px;
+}
+
+.doctor-info h2 {
+  font-size: 32px;
+  color: #2F8F9D;
+}
+
+.title {
+  font-weight: 600;
+  color: #C9A24D;
+  margin-bottom: 15px;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 60px;
+  background: white;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 36px;
+  color: #2F8F9D;
+}
+
+.stat p {
+  font-weight: 500;
+}
+
+.philosophy {
+  padding: 80px;
+  text-align: center;
+}
+
+.philosophy h2 {
+  font-size: 30px;
+  color: #2F8F9D;
+  margin-bottom: 20px;
+}
+
+.philosophy p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

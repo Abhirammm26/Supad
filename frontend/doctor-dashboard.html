@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Dashboard | Supad Footcare</title>
+  <link rel="stylesheet" href="css/doctor-dashboard.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP NAVBAR -->
+<nav class="top-nav">
+  <div class="brand">SUPAD Footcare</div>
+  <div class="nav-right">
+    <span>Dr. Waheeda Banu</span>
+    <button class="logout-btn">Logout</button>
+  </div>
+</nav>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h3>Doctor Panel</h3>
+  <ul>
+    <li class="active">Dashboard</li>
+    <li>Appointments</li>
+    <li>Patients</li>
+    <li>Prescriptions</li>
+  </ul>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+  <section class="overview">
+    <div class="card blue">
+      <h2>12</h2>
+      <p>Today’s Appointments</p>
+    </div>
+
+    <div class="card teal">
+      <h2>154</h2>
+      <p>Total Patients</p>
+    </div>
+
+    <div class="card gold">
+      <h2>6</h2>
+      <p>Pending Reports</p>
+    </div>
+  </section>
+
+  <!-- APPOINTMENTS TABLE -->
+  <section class="appointments">
+    <h2>Today's Appointments</h2>
+
+    <table>
+      <tr>
+        <th>Patient</th>
+        <th>Condition</th>
+        <th>Time</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>Rahul Sharma</td>
+        <td>Diabetic Foot</td>
+        <td>11:30 AM</td>
+        <td><span class="status up-coming">Upcoming</span></td>
+      </tr>
+
+      <tr>
+        <td>Anjali Rao</td>
+        <td>Heel Pain</td>
+        <td>2:00 PM</td>
+        <td><span class="status completed">Completed</span></td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- PATIENT DETAILS -->
+  <section class="patient-details">
+    <h2>Selected Patient Details</h2>
+
+    <div class="details-card">
+      <div>
+        <p><strong>Name:</strong> Rahul Sharma</p>
+        <p><strong>Age:</strong> 52</p>
+        <p><strong>Condition:</strong> Diabetic Foot Ulcer</p>
+        <p><strong>Blood Sugar:</strong> 180 mg/dL</p>
+      </div>
+
+      <div>
+        <p><strong>Contact:</strong> +91 9876543210</p>
+        <p><strong>Email:</strong> rahul@email.com</p>
+        <p><strong>Last Visit:</strong> 10 Feb 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESCRIPTION -->
+  <section class="prescription">
+    <h2>Latest Prescription</h2>
+
+    <div class="prescription-card">
+      <h3>SUPAD Footcare Clinic</h3>
+      <p><strong>Date:</strong> 10 Feb 2026</p>
+      <hr>
+      <p>1. Antibiotic Ointment – Twice daily</p>
+      <p>2. Diabetic Foot Cream – Night application</p>
+      <p>3. Custom Orthotic Insoles – Daily usage</p>
+      <p>4. Follow-up after 2 weeks</p>
+
+      <div class="signature">
+        Dr. Waheeda Banu
+      </div>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>

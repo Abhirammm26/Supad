@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Appointment | Supad Footcare</title>
+
+  <link rel="stylesheet" href="./css/appointment.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter&display=swap"
+    rel="stylesheet"
+  >
+</head>
+<body>
+
+<!-- Floating visuals -->
+<div class="float one"></div>
+<div class="float two"></div>
+
+<!-- Navigation -->
+<nav class="nav">
+  <h2 class="logo">SUPAD Footcare</h2>
+  <a href="index.html"> Home </a>
+</nav>
+
+<!-- Appointment Section -->
+<section class="appointment-wrapper">
+
+  <div class="appointment-info">
+    <h1>Book an Appointment</h1>
+    <p>
+      Appointments at Supad Footcare are handled personally by  
+      <strong>Dr. Waheeda Banu</strong>.
+    </p>
+    <p>
+      Please fill in the form and choose a convenient date.  
+      We prioritize comfort, clarity, and personal attention.
+    </p>
+  </div>
+
+  <form id="appointmentForm" class="appointment-form">
+
+    <input type="text" id="name" placeholder="Patient Full Name" required>
+
+    <input type="tel" id="phone" placeholder="Mobile Number" required>
+
+    <input type="email" id="email" placeholder="Email Address" required>
+
+    <input type="date" id="date" required>
+
+    <textarea id="message" placeholder="Brief concern (optional)"></textarea>
+
+    <button type="submit">Confirm Appointment</button>
+
+    <p id="statusMsg"></p>
+  </form>
+
+</section>
+
+<script src="./js/booking.js"></script>
+</body>
+</html>
